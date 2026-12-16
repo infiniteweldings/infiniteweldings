@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://infiniteweldings.github.io/sitemap.xml

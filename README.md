@@ -1,16 +1,18 @@
-## Hi there 👋
+# Infinite Weldings – site officiel
 
-<!--
-**infiniteweldings/infiniteweldings** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soudure, structure métallique et préfabriqué en Haïti.
 
-Here are some ideas to get you started:
+## Pages
+- index.html – Accueil
+- services.html – Services
+- prefabrique.html – Préfabriqué
+- chantier.html – Chantier
+- modeles.html – Modèles
+- contact.html – Contact
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Autres fichiers
+- style.css – tout le style du site
+- script.js – agrandissement des photos
+- favicon.ico, favicon.png, apple-touch-icon.png – icône du site
+- sitemap.xml, robots.txt – pour Google
+- images/ – toutes les photos et le logo
